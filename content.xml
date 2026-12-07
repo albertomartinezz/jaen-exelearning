@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510014031X84XZ2</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510014031QJDJF9</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Guía Turística de Jaén</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Capital Mundial del Aceite de Oliva</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Guía educativa</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Guía turística completa de Jaén: qué ver, dónde comer, mapa, información práctica y excursiones cercanas.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796641223791</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>New page</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+      <odeBlockId>block-mxd5uuwz-y21rm1ahg</odeBlockId>
+      <blockName>Bloque de contenido</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+          <odeBlockId>block-mxd5uuwz-y21rm1ahg</odeBlockId>
+          <odeIdeviceId>idevice-mxd5uz78-6olp093ag</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<h2>Bienvenidos a Jaén</h2>
+<p><strong>Jaén</strong> es la capital mundial del aceite de oliva, una ciudad andaluza milenaria entre un mar de olivos. Esta guía sencilla reúne lo esencial para disfrutar de la ciudad y su provincia.</p>
+<h3>Qué encontrarás en esta guía</h3>
+<ul>
+<li><strong>Qué ver:</strong> Catedral, Castillo de Santa Catalina, Baños Árabes y más.</li>
+<li><strong>Dónde comer:</strong> la ruta de la tapa y los platos típicos.</li>
+<li><strong>Mapa y ubicación:</strong> cómo llegar y moverte.</li>
+<li><strong>Información práctica:</strong> mejor época, fiestas, alojamiento y presupuesto.</li>
+<li><strong>Excursiones:</strong> Cazorla, Úbeda y Baeza, ruta del aceite.</li>
+</ul>
+<h3>Consejo de oro</h3>
+<p>En Jaén, <strong>con cada bebida viene una tapa gratis</strong>. Es la forma más económica y divertida de descubrir su gastronomía.</p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+      <odeBlockId>block-mxd71fli-30omfrm56</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+          <odeBlockId>block-mxd71fli-30omfrm56</odeBlockId>
+          <odeIdeviceId>idevice-1796643311483-60pul9wck</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+      <odeBlockId>block-mxd71fgd-enyia68v7</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+          <odeBlockId>block-mxd71fgd-enyia68v7</odeBlockId>
+          <odeIdeviceId>idevice-1796643311483-4hbte88c6</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxd5y9yt-becja9vpf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Qué ver</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Qué ver</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxd5y9yt-becja9vpf</odePageId>
+      <odeBlockId>block-mxd5y9yt-0022nau4i</odeBlockId>
+      <blockName>Contenido</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxd5y9yt-becja9vpf</odePageId>
+          <odeBlockId>block-mxd5y9yt-0022nau4i</odeBlockId>
+          <odeIdeviceId>idevice-mxd5y9yu-cegq64rok</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<h2>Qué ver en Jaén</h2>
+<p>Estos son los lugares imprescindibles de la ciudad.</p>
+<h3>Catedral de la Asunción</h3>
+<p>Joya del Renacimiento andaluz, obra de Andrés de Vandelvira. Visita obligada su fachada, el coro, la sacristía y el capítulo.</p>
+<h3>Castillo de Santa Catalina</h3>
+<p>Fortaleza árabe reformada por los cristianos, a 820 m de altitud. Ofrece las mejores vistas panorámicas de la ciudad y del mar de olivos.</p>
+<h3>Baños Árabes</h3>
+<p>Los baños públicos andalusíes mejor conservados de España (siglos XI-XII), bajo el Palacio de Villardompardo. Mantienen las salas fría, templada y caliente.</p>
+<h3>Palacio de Villardompardo</h3>
+<p>Palacio renacentista del siglo XVI que alberga los Baños Árabes y dos museos: Artes y Costumbres Populares y Museo Naïf.</p>
+<h3>Casco Antiguo y Judería</h3>
+<p>Calles estrechas, plazas escondidas e iglesias góticas y mudéjares. Destacan San Bartolomé, la Magdalena y el barrio de la Magdalena.</p>
+<h3>Parque de la Concordia</h3>
+<p>El pulmón verde de la ciudad, con estanque, auditorio al aire libre y esculturas. Ideal para pasear entre la Catedral y el casco antiguo.</p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxd5y9yu-rzxikfkg7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Dónde comer</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Dónde comer</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxd5y9yu-rzxikfkg7</odePageId>
+      <odeBlockId>block-mxd5y9yu-xyeapkon2</odeBlockId>
+      <blockName>Contenido</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxd5y9yu-rzxikfkg7</odePageId>
+          <odeBlockId>block-mxd5y9yu-xyeapkon2</odeBlockId>
+          <odeIdeviceId>idevice-mxd5y9yu-wd48wen5z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<h2>Dónde comer en Jaén</h2>
+<p>Jaén es tapeo puro: con cada bebida suele venir una tapa gratis. Aquí tienes lo imprescindible.</p>
+<h3>La ruta de la tapa</h3>
+<p>Zonas recomendadas: <strong>calle Maestra</strong>, <strong>Bernabé Soriano</strong> y <strong>Plaza San Francisco</strong>.</p>
+<ul>
+<li><strong>Bar La Barra:</strong> tapas generosas y ambiente local.</li>
+<li><strong>Taberna El Manchego:</strong> clásicos de siempre.</li>
+<li><strong>La Vela:</strong> cocina más innovadora.</li>
+<li><strong>Casa Antonio:</strong> tradición y buen producto.</li>
+</ul>
+<h3>Platos típicos</h3>
+<ul>
+<li><strong>Pipirrana jaenera:</strong> ensalada de tomate, pimiento, cebolla, pepino, huevo y atún con mucho aceite de oliva.</li>
+<li><strong>Andrajos:</strong> guiso de pastor con pasta fina, conejo o liebre y tomate.</li>
+<li><strong>Trucha de río:</strong> típica de la Sierra de Cazorla.</li>
+<li><strong>Aceite de oliva virgen extra:</strong> prueba el <em>picual</em> (intenso) y el <em>royal</em> (suave).</li>
+</ul>
+<h3>Postres</h3>
+<p>Ochíos, gachas, roscos de vino y pestiños de miel.</p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxd5y9yv-g6o789jgo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Mapa y ubicación</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Mapa y ubicación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxd5y9yv-g6o789jgo</odePageId>
+      <odeBlockId>block-mxd5y9yv-bbmj3ydw4</odeBlockId>
+      <blockName>Contenido</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxd5y9yv-g6o789jgo</odePageId>
+          <odeBlockId>block-mxd5y9yv-bbmj3ydw4</odeBlockId>
+          <odeIdeviceId>idevice-mxd5y9yv-icynp6hqn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<h2>Mapa y ubicación</h2>
+<p>Jaén está en el corazón de Andalucía, rodeada de olivares.</p>
+<h3>Datos útiles</h3>
+<ul>
+<li><strong>Coordenadas:</strong> 37.768° N, 3.790° W</li>
+<li><strong>Distancias:</strong> Granada 65 km · Córdoba 130 km · Sevilla 250 km · Madrid 330 km.</li>
+<li><strong>Transporte:</strong> estación de autobuses en Av. de Madrid; tren en Linares-Baeza (30 km); aeropuerto de Granada (GRX) a 100 km.</li>
+<li><strong>Aparcamiento:</strong> Parking Catedral (calle Maestra) y Parking Plaza de la Constitución; zona azul en el centro.</li>
+</ul>
+<h3>Cómo llegar</h3>
+<p>En coche por la A-44 (Bailén-Motril) y la A-316. En autobús, ALSA conecta con las principales ciudades andaluzas. Consulta el mapa en <a href="https://www.google.com/maps/place/Ja%C3%A9n" target="_blank" rel="noopener">Google Maps</a>.</p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxd5y9yv-ubak1o7c6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Información práctica</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Información práctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxd5y9yv-ubak1o7c6</odePageId>
+      <odeBlockId>block-mxd5y9yw-393phrnha</odeBlockId>
+      <blockName>Contenido</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxd5y9yv-ubak1o7c6</odePageId>
+          <odeBlockId>block-mxd5y9yw-393phrnha</odeBlockId>
+          <odeIdeviceId>idevice-mxd5y9yx-xbrqfnqxe</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<h2>Información práctica</h2>
+<h3>Mejor época</h3>
+<p>Primavera (abril-junio) y otoño (septiembre-noviembre), con temperaturas suaves. El verano es muy caluroso (más de 35 °C).</p>
+<h3>Fiestas principales</h3>
+<ul>
+<li><strong>Semana Santa:</strong> de Interés Turístico Nacional.</li>
+<li><strong>Feria de San Lucas:</strong> en octubre, la última feria del año en España.</li>
+<li><strong>Romería de la Virgen de la Cabeza:</strong> en abril, en Sierra Morena.</li>
+</ul>
+<h3>Alojamiento</h3>
+<p>Hoteles en el centro (Hotel Xauen, La Laguna, Parador de Jaén en el castillo), hostales y casas rurales en Sierra Mágina y Cazorla.</p>
+<h3>Presupuesto diario</h3>
+<ul>
+<li><strong>Económico:</strong> 40-60 € (hostal y tapeo).</li>
+<li><strong>Medio:</strong> 80-120 € (hotel 3 estrellas y restaurantes).</li>
+<li><strong>Alto:</strong> más de 150 € (Parador y gastronomía).</li>
+</ul>
+<h3>Emergencias y salud</h3>
+<p>Emergencias: <strong>112</strong>. Hospital Universitario de Jaén (Av. del Ejército Español). Farmacias de guardia rotativas.</p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxd5y9yx-gha80z6i0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Excursiones</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Excursiones</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxd5y9yx-gha80z6i0</odePageId>
+      <odeBlockId>block-mxd5y9yx-2qs0l7phu</odeBlockId>
+      <blockName>Contenido</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxd5y9yx-gha80z6i0</odePageId>
+          <odeBlockId>block-mxd5y9yx-2qs0l7phu</odeBlockId>
+          <odeIdeviceId>idevice-mxd5y9yx-pihev0ipd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<h2>Excursiones desde Jaén (menos de 1 hora)</h2>
+<h3>Parque Natural de Cazorla, Segura y Las Villas</h3>
+<p>El mayor espacio protegido de España. Nacimiento del Guadalquivir, senderismo, fauna y el embalse del Tranco. A unos 45 minutos.</p>
+<h3>Úbeda y Baeza</h3>
+<p>Ciudades Patrimonio de la Humanidad por la UNESCO, a unos 40 minutos. Renacimiento puro: Plaza Vázquez de Molina, Sacra Capilla del Salvador y la Catedral de Baeza.</p>
+<h3>Ruta del aceite</h3>
+<p>Martos y Alcaudate, capitales del aceite. Visitas a almazaras centenarias, catas guiadas y compra directa de aceite de oliva virgen extra.</p>
+<h3>Castillos y fortalezas</h3>
+<p>Castillo de Alcaudete (30 minutos) y Fortaleza de la Mota, en Alcalá la Real. Historia y vistas a la campiña.</p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
